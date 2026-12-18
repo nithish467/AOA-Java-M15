@@ -33,8 +33,8 @@ maxProfit
 
 ## Program:
 ```java
-Developed by: DEVADHAARINI D
-Register Number: 212223230040
+Developed by: NITHISHKUMAR S
+Register Number: 212223240109
 
 import java.util.*;
 
